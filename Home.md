@@ -1,2 +1,2 @@
 Welcome to the ARdrone wiki!
-[[my test|test-ref]]
+[[my test|test]]
