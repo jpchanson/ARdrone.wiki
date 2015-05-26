@@ -39,7 +39,18 @@ This page is dedicated to Low level information about the Parrot AR Drone 2.0.
 
 
 #Software Interface
+The drone operates as a mini wifi AP/router, in order to send commands to the drone the users Computer must be connected to the drone's network, from there one can send AT Commands to certain UDP ports and the drone will respond to them
+
 ##UDP ports
+The following ports are used for the specified purposes:
+
+| Port Number | Port Type | Use  |
+| ----------- | :-------: | :--: |
+| 5554        | UDP       | Nav Data sent from drone on this port  |
+| 5555        | TCP       | Video streamed from the drone on this port |
+| 5556        | UDP       | AT Commands sent to drone on this port |
+| 5559        | TCP       | Control Port, for critical data |
+
 ##AT Commands
 
 #Notes
