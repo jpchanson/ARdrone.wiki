@@ -83,5 +83,11 @@ The most commonly used commands will be those starting `AT*PCMD` as these are th
 * where `seq` is the (total number of commands up to this point)+1
 * everything after `seq` are the arguments:
   * The first argument is the progressive command flag 1=on 0=off
+  * The second argument is the tilt value, -ve=left, +ve=right
+  * The third argument is the pitch value, -ve=nose down, +ve=nose up
+  * The fourth argument is the vertical speed(gaz), -ve=down, +ve=up
+  * The fifth argument is the angular spin(rotation), -ve=left spin, +ve=right spin
+
+So in the case of the above command it does nothing but hover.
 
 #Notes
