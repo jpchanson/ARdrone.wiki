@@ -64,5 +64,20 @@ Controlling and configuring the drone is done by sending AT commands on UDP port
 A fourth communication channel, called control port, can be established on TCP port 5559 to transfer critical data, by opposition to the other data that can be lost with no dangerous effect.It is used to retrieve configuration data, and to acknowledge important information such as the sending of configuration information.
 
 ##AT Commands
+The commands sent to the drone are formatted in the following way:  
+`<AT Command>=<sequence No>,<argument1>,<argument2>,...<argumentN>`
+
+|  AT Command   | Arguments  | Description |
+|:-------------:|:----------:|:-----------:|
+| AT*REF        | input      |Takeoff, Landing and Emergency stop commands|
+| AT*PCMD       | flag, roll, pitch, gaz, yaw | general movement|
+| AT*PCMD_MAG   | flag, roll, pitch, gaz, yaw, psi, psi accuracy|general movement with absolute control support|
+| AT*FTRIM      | N/A        |Sets the reference for the horizontal plane (must beon ground)|
+| AT*CONFIG     | Key value  |Configuration of the AR.Drone 2.0|
+| AT*CONFIG_IDS | Session, User, Application ID's|Identifiers for AT*CONFIG commands|
+| AT*COMWDG     | N/A|Reset the communication watchdog|
+| AT*CALIB      | Device Number|Ask   the   drone   to   calibrate   the   magnetometer(must be flying)|
+
+
 
 #Notes
