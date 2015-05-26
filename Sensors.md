@@ -1,1 +1,2 @@
-#Sensors
+-SensorManager  
+-UDP port 5554  
