@@ -91,7 +91,8 @@ The most commonly used commands will be those starting `AT*PCMD` as these are th
 So in the case of the above command it does nothing but hover. However by changing the arguments to appropriate values you can make the thing move more or less as you wish.
 
 ###Important  
-The values given in the arguments must be integer representations of floating point numbers, see my [[helper class|https://github.com/jpchanson/ARdrone/blob/master/src/Drone/Helpers/IntToFloat.java]] for details.
+* The values given in the arguments must be integer representations of floating point numbers, see my [[helper class|https://github.com/jpchanson/ARdrone/blob/master/src/Drone/Helpers/IntToFloat.java]] for details.
+* The value given for sequence must be greater than zero or else the command will not work.
 
 #Notes
 [[Parrot Developers Guide| https://github.com/jpchanson/ARdrone/blob/master/docs/ARdroneDevGuide.pdf]]
