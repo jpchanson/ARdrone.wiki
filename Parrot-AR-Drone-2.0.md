@@ -80,6 +80,8 @@ The commands sent to the drone are formatted in the following way:
 
 The most commonly used commands will be those starting `AT*PCMD` as these are the general movement commands. These, specifically, are of the form:  
 `AT*PCMD=seq,1,0,0,0,0`  
-where `seq` is the (total number of commands up to this point)+1
+* where `seq` is the (total number of commands up to this point)+1
+* everything after `seq` are the arguments:
+  * The first argument is the progressive command flag 1=on 0=off
 
 #Notes
