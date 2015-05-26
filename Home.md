@@ -6,7 +6,7 @@ The project was split into sub problems:
 -[[Sensors|Sensors]]  
 -[[Control|Controls]]  
 -[[GUI|GUI]]  
--[[QR Capture|QRcapture]]  
--[[Travelling Salesman|TravellingSalesman]]  
+-[[QR Capture|QR Capture]]  
+-[[Travelling Salesman|Travelling Salesman]]  
 
 This project has been written in Java as that was one of brunel's requirements, even though the native SDK is written in C++.
