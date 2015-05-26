@@ -1,5 +1,5 @@
 #Introduction
-This page is dedicated to Low level information about the Parrot AR Drone 2.0.
+This page is dedicated to Low level information about the Parrot AR Drone 2.0. It has been collated from a variety of sources both official Parrot docs as well as other unofficial sources.
 
 #Hardware Specification
 ##System
@@ -78,6 +78,8 @@ The commands sent to the drone are formatted in the following way:
 | AT*COMWDG     | N/A|Reset the communication watchdog|
 | AT*CALIB      | Device Number|Ask   the   drone   to   calibrate   the   magnetometer(must be flying)|
 
-
+The most commonly used commands will be those starting `AT*PCMD` as these are the general movement commands. These, specifically, are of the form:  
+`AT*PCMD=seq,1,0,0,0,0`  
+where `seq` is the (total number of commands up to this point)+1
 
 #Notes
