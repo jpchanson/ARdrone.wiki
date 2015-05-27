@@ -1,5 +1,5 @@
 # How to access sensor data
-The sensor data is managed by the SensorManager(Drone.Hardware.SensorMAnager), it provides methods to retrieve various sensor values. Most of the get methods of the SensorManager are static, so you only need to have one instance in any program. the following snippet is an example of how to get the current X-velocity:  
+The sensor data is managed by the SensorManager(Drone.Hardware.SensorManager), it provides methods to retrieve various sensor values. Most of the get methods of the SensorManager are static, so you only need to have one instance in any program. the following snippet is an example of how to get the current X-velocity:  
 
 ```java
 SensorManager mySensorManager = new SensorManager();
