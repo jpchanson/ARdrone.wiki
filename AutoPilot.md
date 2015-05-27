@@ -1,6 +1,6 @@
 * State pattern
-  *states
-  *context
-  *states interface
+  * states
+  * context
+  * states interface
 
 *flow of execution
