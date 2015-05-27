@@ -6,7 +6,7 @@
 The Model consists of the Hardware interaction code as well as the code for working out the location of the drone.  
 * Drone.Hardware.* - The hardware interaction code: SensorManager, AT_Command_Reciever
 * Drone.DroneController.Location - needs moving to another package
-* Drone.DroneCommands.* - The [[Command Pattern|Controls]] classes 
+* Drone.DroneCommands.* - The [[Command Pattern|Controls]] classes used for [[controlling|Controls]] the drone.
 
 #View
 Contains all the code for displaying information to the user, there is currently a test [[GUI|GUI]] contained in Drone.View.BasicSwingView, as well as an View Interface to standardise the usage of views.
