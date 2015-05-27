@@ -3,7 +3,7 @@ The Drone.DroneController.Autopilot package contains a GOF state pattern that ac
 ![state UML](http://upload.wikimedia.org/wikipedia/commons/9/90/State_Design_Pattern_UML_Class_Diagram.png)
 
 #Context
-
+AutoPilot.java is the context class in this state pattern
 
 #States
 
