@@ -9,7 +9,7 @@ The Model consists of the Hardware interaction code as well as the code for work
 * Drone.DroneCommands.* - The [[Command Pattern|Controls]] classes 
 
 #View
-Contains all the code for displaying information to the user, there is currently a test GUI contained in Drone.View.BasicSwingView, as well as an View Interface to standardise the usage of views.
+Contains all the code for displaying information to the user, there is currently a test [[GUI|GUI]] contained in Drone.View.BasicSwingView, as well as an View Interface to standardise the usage of views.
 
 #Controller
 Contains the code responsible for controlling the behaviour of the drone on a macroscopic level. It includes an AutoPilot([[Drone.DroneController.AutoPilot.AutoPilot|AutoPilot]]) class  which can move the drone to a target coordinate.
