@@ -19,12 +19,12 @@ This is the default state of the AutoPilot, it is responisble for identifying wh
 __NB//__ As a conditional statement is used there is a hierarchy to the selection, first it tests the X value, then the Y value, then the Z value. If none of these are off (+/- error value) then it prints "target reached" to the console and returns to its calling function.
 
 ##AdjustXState
+This state uses another conditional statement to determine whether the X value is too positive or too negative (+/- Error value), if it is too positive it moves the drone in the negative X direction, and if it is too negative it moves the drone in the positive X direction.
 
+However the movement is one unit long (i.e. 30ms or so), so after this movement has been completed the state transitions back to the ThinkingState and the process repeats until the X coord is within acceptable limits.
 
 ##AdjustYState
-
+This adjusts the Y state, in a more or less identical way to the above.
 
 ##AdjustZState
-
-
-#Flow Of Execution
+This adjusts the Z state, in a more or less identical way to the above.
