@@ -3,6 +3,7 @@ This project was part of a Brunel University Code-a-thon, to control a [[Parrot 
 
 The project was split into sub problems:
 
+- [[Drone Specs|Parrot AR Drone 2.0]]
 - [[Sensors|Sensors]]  
 - [[Control|Controls]]  
 - [[GUI|GUI]]  
