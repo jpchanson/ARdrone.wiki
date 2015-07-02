@@ -95,4 +95,4 @@ So in the case of the above command it does nothing but hover. However by changi
 * The value given for sequence must be greater than zero or else the command will not work.
 
 #Notes
-[[Parrot Developers Guide| https://github.com/jpchanson/ARdrone/blob/master/docs/ARdroneDevGuide.pdf]]
+[[Parrot Developers Guide| https://jpchanson.github.io/ARdrone/ParrotDevGuide.pdf]]
